@@ -13,8 +13,8 @@
 | saved_businesses | integer  |                                  | Foreign Key |
 | created_at       | datetime | index                            |             |
 
-A `user` can have many `reviews` through `reviewer_id`
-A `user` can have many `businesses` through `owner_id`
+* A `user` can have many `reviews` through `reviewer_id`
+* A `user` can have many `businesses` through `owner_id`
 
 ## Business Table
 
@@ -27,11 +27,11 @@ A `user` can have many `businesses` through `owner_id`
 | rating        | integer  |             |             |
 | created_at    | datetime |             |             |
 
-A `business` can belong to a `user` through `owner_id`
-A `business` can have many `reviews` through `business_id`
-A `business` can have many `highlights` as `features`
-A `business` can have many `amenities` as `features`
-A `business` can have many `services` as `features`
+* A `business` can belong to a `user` through `owner_id`
+* A `business` can have many `reviews` through `business_id`
+* A `business` can have many `highlights` as `features`
+* A `business` can have many `amenities` as `features`
+* A `business` can have many `services` as `features`
 
 ## Reviews Table
 
@@ -45,8 +45,8 @@ A `business` can have many `services` as `features`
 | image_file_name | string   |                                  |             |
 | created_at      | datetime |                                  |             |
 
-A `review` will belong to a `user` through `reviewer_id`
-A `review` will belong to a `business` through `business_id`
+* A `review` will belong to a `user` through `reviewer_id`
+* A `review` will belong to a `business` through `business_id`
 
 ## Features Table
 
@@ -60,5 +60,5 @@ A `review` will belong to a `business` through `business_id`
 | contact_free_service | boolean  |         |             |
 | curbside_pickup      | boolean  |         |             |
 
-The class `Feature` will inherit from `ApplicationRecord` and will be user under the alias of `featurable` as a polymorphic association.
+* The class `Feature` will inherit from `ApplicationRecord` and will be user under the alias of `featurable` as a polymorphic association.
 
