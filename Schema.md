@@ -24,13 +24,14 @@ A `user` can have many `businesses` through `owner_id`
 | name          | string   | null: false |             |
 | owner_id      | string   |             | Foreign Key |
 | category      | string   | null: false |             |
-| highlights_id | integer  |             | Foreign Key |
-| services_id   | integer  |             | Foreign Key |
-| amenities_id  | integer  |             | Foreign Key |
+| rating        | integer  |             |             |
 | created_at    | datetime |             |             |
 
 A `business` can belong to a `user` through `owner_id`
 A `business` can have many `reviews` through `business_id`
+A `business` can have many `highlights` as `features`
+A `business` can have many `amenities` as `features`
+A `business` can have many `services` as `features`
 
 ## Reviews Table
 
@@ -47,4 +48,17 @@ A `business` can have many `reviews` through `business_id`
 A `review` will belong to a `user` through `reviewer_id`
 A `review` will belong to a `business` through `business_id`
 
+## Features Table
+
+| Field                | Datatype | Details | Other       |
+|----------------------|----------|---------|-------------|
+| id                   | integer  |         | Primary Key |
+| delivery_offered     | boolean  |         |             |
+| dogs_allowed         | boolean  |         |             |
+| accepts_credit_cards | boolean  |         |             |
+| outdoor_seating      | boolean  |         |             |
+| contact_free_service | boolean  |         |             |
+| curbside_pickup      | boolean  |         |             |
+
+The class `Feature` will inherit from `ApplicationRecord` and will be user under the alias of `featurable` as a polymorphic association.
 
