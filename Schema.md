@@ -2,7 +2,7 @@
 
 | Field            | Datatype | Details                          | Other       |
 |------------------|----------|----------------------------------|-------------|
-| user_id          | integer  | index, null: false, unique: true | Primary Key |
+| id               | integer  | index, null: false, unique: true | Primary Key |
 | first_name       | string   | null: false                      |             |
 | last_name        | string   | null: false                      |             |
 | email            | string   | index, null: false, unique: true |             |
@@ -20,7 +20,7 @@ A `user` can have many `businesses` through `owner_id`
 
 | Field         | Datatype | Details     | Other       |
 |---------------|----------|-------------|-------------|
-| business_id   | integer  |             | Primary Key |
+| id            | integer  |             | Primary Key |
 | name          | string   | null: false |             |
 | owner_id      | string   |             | Foreign Key |
 | category      | string   | null: false |             |
@@ -37,7 +37,7 @@ A `business` can have many `services` as `features`
 
 | Field           | Datatype | Details                          | Other       |
 |-----------------|----------|----------------------------------|-------------|
-| review_id       | integer  |                                  | Primary Key |
+| id              | integer  |                                  | Primary Key |
 | reviewer_id     | integer  | index, null: false, unique: true | Foreign Key |
 | business_id     | integer  | index, null: false, unique: true | Foreign Key |
 | body            | text     | null: false                      |             |
