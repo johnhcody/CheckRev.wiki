@@ -8,10 +8,12 @@
 | email            | string   | index, null: false, unique: true |             |
 | password_digest  | string   | null: false                      |             |
 | session_token    | string   | index, null: false, unique: true |             |
-| zipcode          | string   | null: false                      |             |
+| zipcode          | integer  | null: false                      |             |
 | birthdate        | datetime |                                  |             |
 | saved_businesses | integer  |                                  | Foreign Key |
 | created_at       | datetime | index                            |             |
+| updated_at       | datetime | index                            |             |
+
 
 * A `user` can have many `reviews` through `reviewer_id`
 * A `user` can have many `businesses` through `owner_id`
@@ -29,6 +31,8 @@
 | category      | string   | null: false |             |
 | rating        | integer  |             |             |
 | created_at    | datetime |             |             |
+| updated_at    | datetime |             |             |
+
 
 * A `business` can belong to a `user` through `owner_id`
 * A `business` can have many `reviews` through `business_id`
@@ -47,6 +51,8 @@
 | image           | binary   |                                  |             |
 | image_file_name | string   |                                  |             |
 | created_at      | datetime |                                  |             |
+| updated_at      | datetime | index                            |             |
+
 
 * A `review` will belong to a `user` through `reviewer_id`
 * A `review` will belong to a `business` through `business_id`
