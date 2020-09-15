@@ -29,7 +29,7 @@
 | zipcode       | integer  | null: false |             |
 | owner_id      | string   |             | Foreign Key |
 | category      | string   | null: false |             |
-| rating        | integer  |             |             |
+| ratingAvg     | integer  |             |             |
 | created_at    | datetime |             |             |
 | updated_at    | datetime |             |             |
 
@@ -48,6 +48,7 @@
 | reviewer_id     | integer  | index, null: false, unique: true | Foreign Key |
 | business_id     | integer  | index, null: false, unique: true | Foreign Key |
 | body            | text     | null: false                      |             |
+| rating          | integer  | null: false                      |             |
 | image           | binary   |                                  |             |
 | image_file_name | string   |                                  |             |
 | created_at      | datetime |                                  |             |
