@@ -18,6 +18,43 @@
         highlightsId: [1, 4, 8],
         servicesId: [6, 7, 9],
         ratingAvg: 4.33
+        hours: {
+            Sunday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            Monday: {
+                open: false,
+                openTime: null,
+                closeTime: null
+            },
+            Tuesday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            Wednesday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            Thursday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            Friday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            Saturday: {
+                open: true,
+                openTime: "10:00",
+                closeTime: "23:00"
+            },  
+        }
       },
       2: {
         id: 2,
@@ -32,6 +69,43 @@
         highlightsId: [4, 6, 11],
         servicesId: [4, 9]
         ratingAvg: 4.25
+        hours: {
+            Sunday: {
+                open: false,
+                openTime: null,
+                closeTime: null
+            },
+            Monday: {
+                open: true,
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            Tuesday: {
+                open: true,
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            Wednesday: {
+                open: true,
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            Thursday: {
+                open: true,
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            Friday: {
+                open: true,
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            Saturday: {
+                open: false,
+                openTime: null,
+                closeTime: null
+            },
+        }
       }
     },
     users: {
