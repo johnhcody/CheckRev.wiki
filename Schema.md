@@ -22,6 +22,8 @@
 |---------------|----------|-------------|-------------|
 | id            | integer  |             | Primary Key |
 | name          | string   | null: false |             |
+| location      | string   | null: false |             |
+| zipcode       | integer  | null: false |             |
 | owner_id      | string   |             | Foreign Key |
 | category      | string   | null: false |             |
 | rating        | integer  |             |             |
