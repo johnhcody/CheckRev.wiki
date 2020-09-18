@@ -32,6 +32,9 @@
 | logitude      | float    | null: false |             |
 | latitude      | float    | null: false |             |
 | web_address   | string   |             |             |
+| pricing_level | string   |             |             |
+| phone_number  | string   |             |             |
+| hours         | string   |             |             |
 | owner_id      | string   |             | Foreign Key |
 | category_id   | integer  | null: false | Foreign Key |
 | created_at    | datetime |             |             |
