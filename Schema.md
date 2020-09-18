@@ -8,7 +8,7 @@
 | email            | string   | index, null: false, unique: true |             |
 | password_digest  | string   | null: false                      |             |
 | session_token    | string   | index, null: false, unique: true |             |
-| zipcode          | integer  | null: false                      |             |
+| zipcode          | integer  | null: false, index               |             |
 | birthdate        | datetime |                                  |             |
 | created_at       | datetime |                                  |             |
 | updated_at       | datetime |                                  |             |
@@ -20,26 +20,25 @@
 
 ## `businesses`
 
-| Field         | Datatype | Details     | Other       |
-|---------------|----------|-------------|-------------|
-| id            | integer  |             | Primary Key |
-| name          | string   | null: false |             |
-| address_1     | string   | null: false |             |
-| address_2     | string   | null: false |             |
-| city          | string   | null: false |             |
-| state         | string   | null: false |             |
-| zipcode       | integer  | null: false |             |
-| logitude      | float    | null: false |             |
-| latitude      | float    | null: false |             |
-| web_address   | string   |             |             |
-| pricing_level | string   |             |             |
-| phone_number  | string   |             |             |
-| hours         | string   |             |             |
-| owner_id      | string   |             | Foreign Key |
-| category_id   | integer  | null: false | Foreign Key |
-| created_at    | datetime |             |             |
-| updated_at    | datetime |             |             |
-
+| Field         | Datatype | Details            | Other       |
+|---------------|----------|--------------------|-------------|
+| id            | integer  |                    | Primary Key |
+| name          | string   | null: false, index |             |
+| address_1     | string   | null: false        |             |
+| address_2     | string   | null: false        |             |
+| city          | string   | null: false, index |             |
+| state         | string   | null: false        |             |
+| zipcode       | integer  | null: false        |             |
+| logitude      | float    | null: false        |             |
+| latitude      | float    | null: false        |             |
+| web_address   | string   |                    |             |
+| pricing_level | string   |                    |             |
+| phone_number  | string   |                    |             |
+| hours         | string   |                    |             |
+| owner_id      | string   |                    | Foreign Key |
+| category_id   | integer  | null: false        | Foreign Key |
+| created_at    | datetime |                    |             |
+| updated_at    | datetime |                    |             |
 
 * A `business` can belong to an `owner` through `users`, `foreign_key: :owner_id`
 * A `business` can belong to a `category` through `business_categories`, `foreign_key: :category_id`
