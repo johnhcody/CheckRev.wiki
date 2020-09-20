@@ -108,6 +108,9 @@
 | gender_neutral_bathroom | boolean  |         |             |
 | open_to_all             | boolean  |         |             |
 
+note: `amenities` will all have default value of `false` and can be changed to `true` upon user input which will trigger the text referenced in the `Seed Data` Wiki Page to appear with the review.
+
+
 ## `highlights`
 
 |         field        | datatype | details | other       |
@@ -123,7 +126,7 @@
 |        walk-in       |  boolean |         |             |
 |  discounts_available |  boolean |         |             |
 
-
+note: `highlight` will all have default value of `false` and can be changed to `true` upon user input which will trigger the text referenced in the `Seed Data` Wiki Page to appear on the business page.
 
 ## `business_highlights`
 
