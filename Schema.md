@@ -82,6 +82,7 @@ note: A `user` will be prompted to input the hours upon creation of a `business`
 | business_id     | integer  | null: false, index               | Foreign Key |
 | body            | text     | null: false                      |             |
 | rating          | integer  | null: false                      |             |
+| price_rating    | integer  | null: false                      |             |
 | created_at      | datetime |                                  |             |
 | updated_at      | datetime |                                  |             |
 
