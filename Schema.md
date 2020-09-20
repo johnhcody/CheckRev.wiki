@@ -71,6 +71,7 @@
 | sat_close   | time     |         |             |
 | notes       | string   |         |             |
 
+note: A `user` will be prompted to input the hours upon creation of a `business`
 
 ## `reviews`
 
