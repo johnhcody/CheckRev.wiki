@@ -94,68 +94,25 @@ note: A `user` will be prompted to input the hours upon creation of a `business`
 |          field          | datatype | details | other       |
 |:-----------------------:|:--------:|---------|-------------|
 | id                      | integer  |         | Primary Key |
-| accepts_reservations    | boolean  |         |             |
-| waitlist                | boolean  |         |             |
-| cash_back               | boolean  |         |             |
-| reservation             | boolean  |         |             |
-| outdoor_seating         | boolean  |         |             |
-| kid_friendly            | boolean  |         |             |
-| wheelchair_accessible   | boolean  |         |             |
-| coat_check              | boolean  |         |             |
-| has_tv                  | boolean  |         |             |
-| dogs_allowed            | boolean  |         |             |
-| waiter_service          | boolean  |         |             |
-| full_bar                | boolean  |         |             |
-| beer_wine_only          | boolean  |         |             |
-| happy_hour              | boolean  |         |             |
-| breakfast               | boolean  |         |             |
-| brunch                  | boolean  |         |             |
-| dinner                  | boolean  |         |             |
-| dj                      | boolean  |         |             |
-| juke_box                | boolean  |         |             |
-| karaoke                 | boolean  |         |             |
-| live_music              | boolean  |         |             |
-| free_wifi               | boolean  |         |             |
-| paid_wifi               | boolean  |         |             |
-| credit_card             | boolean  |         |             |
-| cryptocurrency          | boolean  |         |             |
-| apple_pay               | boolean  |         |             |
-| android_pay             | boolean  |         |             |
-| valet_parking           | boolean  |         |             |
-| street_parking          | boolean  |         |             |
-| private_parking         | boolean  |         |             |
-| sells_gift_certificates | boolean  |         |             |
-| request_quote           | boolean  |         |             |
-| fast_response           | boolean  |         |             |
-| military_discount       | boolean  |         |             |
-| gender_neutral_bathroom | boolean  |         |             |
-| open_to_all             | boolean  |         |             |
+| amenities_description   | string   |         |             |
 
-note: `amenities` will all have default value of `false` and can be changed to `true` upon user input which will trigger the text referenced in the `Seed Data` Wiki Page to appear with the review.
+note: `amenities` has options for the `amenities_description` field that can be referenced in the `Seed Data` Wiki Page to appear with the review.
 
 
 ## `highlights`
 
-|         field        | datatype | details | other       |
-|:--------------------:|:--------:|---------|-------------|
-|          id          |  integer |         | Primary Key |
-|      great_value     |  boolean |         |             |
-| professional_service |  boolean |         |             |
-|   great_atmosphere   |  boolean |         |             |
-|     locally_owned    |  boolean |         |             |
-|     eco_friendly     |  boolean |         |             |
-|   free_consultation  |  boolean |         |             |
-|       efficient      |  boolean |         |             |
-|        walk-in       |  boolean |         |             |
-|  discounts_available |  boolean |         |             |
+|            field        | datatype | details | other       |
+|:-----------------------:|:--------:|---------|-------------|
+| id                      | integer  |         | Primary Key |
+| highlights_description  | string   |         |             |
 
-note: `highlight` will all have default value of `false` and can be changed to `true` upon user input which will trigger the text referenced in the `Seed Data` Wiki Page to appear on the business page.
+note: `highlights` has options for the `amenities_description` field that can be referenced referenced in the `Seed Data` Wiki Page to appear on the business page.
 
 ## `business_highlights`
 
 |     field    | datatype | details | other |
 |:------------:|:--------:|---------|-------|
-|  business_id |  integer |         |       |
+| business_id  |  integer |         |       |
 | highlight_id |  integer |         |       |
 
 note: `business_highlights` is a joins table enabling a many to many relationship between business and highlights.
