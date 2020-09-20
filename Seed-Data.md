@@ -88,7 +88,6 @@
 | 84 | Public Relations              |
 | 85 | Trainers                      |
 
-
 ## `restaurant_category`
 
 | id |     description    |
@@ -178,50 +177,48 @@
 | 10 |   Discounts Available   |
 | 11 | Satisfaction Guaranteed |
 
-## `features`
+This seed data will serves as the text to display the highlights of a business
+
+## `amenities`
 
 | id |        description       |
 |:--:|:------------------------:|
-|  1 | Reservations             |
+|  1 | Accepts Reservations     |
 |  2 | Waitlist                 |
 |  3 | Cash Back                |
-|  4 | Open Now                 |
-|  5 | Takes Reservations       |
-|  6 | Outdoor Seating          |
-|  7 | Good for Kids            |
-|  8 | Wheelchair Accessible    |
-|  9 | Coat Check               |
-| 10 | Has TV                   |
-| 11 | Dogs Allowed             |
-| 12 | Waiter Service           |
-| 13 | Full Bar                 |
-| 14 | Beer & Wine Only         |
-| 15 | Good for Happy Hour      |
-| 16 | Serves Breakfast         |
-| 17 | Serves Brunch            |
-| 18 | Serves Dinner            |
-| 19 | DJ                       |
-| 20 | Juke Box                 |
-| 21 | Karaoke                  |
-| 22 | Live Music               |
-| 23 | Free Wifi                |
-| 24 | Paid Wifi                |
-| 25 | Accepts Credit Cards     |
-| 26 | Accepts Cryptocurrency   |
-| 27 | Accepts Apply Pay        |
-| 28 | Accepts Android Pay      |
-| 29 | Valet Parking            |
-| 30 | Street Parking           |
-| 31 | Private Lot              |
-| 32 | Garage Parking           |
-| 33 | Validated Parking        |
-| 34 | Offering a Deal          |
-| 35 | Sells Gift Certificates  |
-| 36 | Request a Quote          |
-| 37 | Fast-Responding          |
-| 38 | Offers Military Discount |
-| 39 | Gender Neutral Restrooms |
-| 40 | Open to All              |
+|  4 | Takes Reservations       |
+|  5 | Outdoor Seating          |
+|  6 | Good for Kids            |
+|  7 | Wheelchair Accessible    |
+|  8 | Coat Check               |
+|  9 | Has TV                   |
+| 10 | Dogs Allowed             |
+| 11 | Waiter Service           |
+| 12 | Full Bar                 |
+| 13 | Beer & Wine Only         |
+| 14 | Good for Happy Hour      |
+| 15 | Serves Breakfast         |
+| 16 | Serves Brunch            |
+| 17 | Serves Dinner            |
+| 18 | DJ                       |
+| 19 | Juke Box                 |
+| 20 | Karaoke                  |
+| 21 | Live Music               |
+| 22 | Free Wifi                |
+| 23 | Paid Wifi                |
+| 24 | Accepts Credit Cards     |
+| 25 | Accepts Cryptocurrency   |
+| 26 | Accepts Apply Pay        |
+| 27 | Accepts Android Pay      |
+| 28 | Valet Parking            |
+| 29 | Street Parking           |
+| 30 | Private Lot              |
+| 31 | Sells Gift Certificates  |
+| 32 | Request a Quote          |
+| 33 | Fast-Responding          |
+| 34 | Offers Military Discount |
+| 35 | Gender Neutral Restrooms |
+| 36 | Open to All              |
 
 
-note: Only businesses with the category of `restaurant` will have access to `features` with an `id` between 1 and 22.  The rest of the `features` are available to all businesses, including restaurants.
+note: Only businesses with the category of `restaurant` will have access to `features` with an `id` between 1 and 21.  The rest of the `features` are available to all businesses, including restaurants.  This seed data will serves as the text to display the amenities of a business
