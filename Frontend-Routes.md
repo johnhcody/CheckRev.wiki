@@ -11,7 +11,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/businesses`
+* `/search`
   * `BusinessIndex`
     * `BusinessIndexItem`
       * `BusinessRating`
@@ -28,7 +28,6 @@
       * `BusinessHours`
     * `BusinessAmenities`
     * `BusinessAbout`
-    * `BusinessAskTheCommunity`
     * `BusinessReviewsIndex`
       * `BusinessReview`
 * `/businesses/:businessId/review-new`
