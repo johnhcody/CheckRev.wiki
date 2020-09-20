@@ -9,110 +9,52 @@
         id: 1,
         name: "El Cantina Mexican Restaurant",
         category: "Restaurant",
+        type: "Restaurant",
         city: "San Francisco",
         state: "California",
         zipcode: 94061,
-        owner_id: 11,
-        reviewerIds: [6, 7, 12],
+        location: {
+            lat: 37.775,
+            lng: 122.419
+          }
+        ownerId: 11,
+        reviewIds: [6, 7, 12],
         amenitiesId: [3, 5, 2],
         highlightsId: [1, 4, 8],
         servicesId: [6, 7, 9],
-        ratingAvg: 4.33
-        hours: {
-            Sunday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },
-            Monday: {
-                open: false,
-                openTime: null,
-                closeTime: null
-            },
-            Tuesday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },
-            Wednesday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },
-            Thursday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },
-            Friday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },
-            Saturday: {
-                open: true,
-                openTime: "10:00",
-                closeTime: "23:00"
-            },  
-        }
+        ratingAvg: 4.33,
+        hours: ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+        webAddress: "https://www.elcantina.com",
+        phoneNumber: "809-928-2938" 
       },
       2: {
         id: 2,
         name: "JHC Landcscaping Service",
-        category: "Landscaping",
+        category: "Home Services",
+        type: "Landscaping",
         city: "Boston",
         state: "Massachusetts",
         zipcode: 02101,
-        owner_id: 34,
-        reviewerIds: [5, 6, 19],
+        location: {
+            lat: 42.360,
+            lng: 71.058
+          }
+        ownerId: 34,
+        reviewIds: [5, 6, 19],
         amenitiesId: [1, 2, 12],
         highlightsId: [4, 6, 11],
-        servicesId: [4, 9]
-        ratingAvg: 4.25
-        hours: {
-            Sunday: {
-                open: false,
-                openTime: null,
-                closeTime: null
-            },
-            Monday: {
-                open: true,
-                openTime: "09:00",
-                closeTime: "17:00"
-            },
-            Tuesday: {
-                open: true,
-                openTime: "09:00",
-                closeTime: "17:00"
-            },
-            Wednesday: {
-                open: true,
-                openTime: "09:00",
-                closeTime: "17:00"
-            },
-            Thursday: {
-                open: true,
-                openTime: "09:00",
-                closeTime: "17:00"
-            },
-            Friday: {
-                open: true,
-                openTime: "09:00",
-                closeTime: "17:00"
-            },
-            Saturday: {
-                open: false,
-                openTime: null,
-                closeTime: null
-            },
-        }
+        servicesId: [4, 9],
+        ratingAvg: 4.25,
+        hours: ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+        webAddress: "https://www.landscapebyjhc.com",
+        phoneNumber: "508-987-6764" 
       }
     },
     users: {
       1: {
         id: 1,
-        first_name: "Bill",
-        last_name: "Simmons",
+        firstName: "Bill",
+        lastName: "Simmons",
         email: "bsimmons@gmail.com",  
         zipcode: 02347,
         birthdate: 09/07/1984,
@@ -121,8 +63,8 @@
       },
       2: {
         id: 2,
-        first_name: "Roger",
-        last_name: "Jones",
+        firstName: "Roger",
+        lastName: "Jones",
         email: "rog.jones@gmail.com",  
         zipcode: 02561,
         birthdate: 12/11/1992,
@@ -136,18 +78,14 @@
         reviewerId: 3,
         businessId: 4,
         body: "The homemade pasta is amazing! Also very fairly priced",  
-        rating: 5,
-        imageURL: "<image_url>",
-        imageName: "spaghetti"        
+        rating: 5,       
       },
       2: {
         id: 2,
         reviewerId: 4,
         businessId: 12,
         body: "Timely and Professional Service! Would highly recommend!",  
-        rating: 5,
-        imageURL: "<image_url>",
-        imageName: "spaghetti"        
+        rating: 5,     
       },
   },
   ui: {
@@ -161,4 +99,3 @@
   },
   session: { currentUserId: 15 }
 }
-```
