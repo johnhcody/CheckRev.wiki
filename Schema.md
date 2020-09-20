@@ -36,8 +36,8 @@
 | phone_number      | string   |                    |             |
 | business_type     | string   |                    |             |
 | business_category | string   |                    |             |
-| hours             | string   |                    |             |
 | owner_id          | integer  | index              | Foreign Key |
+| hours_id          | integer  | index              | Foreign Key |
 | created_at        | datetime |                    |             |
 | updated_at        | datetime |                    |             |
 
@@ -48,6 +48,28 @@
 * A `business` can have many `amenities` through `business_amenities`
 * A `business` can have one `business_type` and one `business_category` which can be referenced in the `Seed Data` Wiki Page
 
+
+## `hours`
+
+| field       | datatype | details | other       |
+|-------------|----------|---------|-------------|
+| id          | integer  |         | Primary Key |
+| business_id | integer  | index   |             |
+| sun_open    | time     |         |             |
+| sun_close   | time     |         |             |
+| mon_open    | time     |         |             |
+| mon_close   | time     |         |             |
+| tues_open   | time     |         |             |
+| tues_close  | time     |         |             |
+| wed_open    | time     |         |             |
+| wed_close   | time     |         |             |
+| thur_open   | time     |         |             |
+| thur_close  | time     |         |             |
+| fri_open    | time     |         |             |
+| fri_close   | time     |         |             |
+| sat_open    | time     |         |             |
+| sat_close   | time     |         |             |
+| notes       | string   |         |             |
 
 
 ## `reviews`
