@@ -36,7 +36,7 @@
 | 32 | Signmaking                    |
 | 33 | Video/Film Production         |
 | 34 | Event Planning & Services     |
-| 35 | SHopping                      |
+| 35 | Shopping                      |
 | 36 | Personal Injury Law           |
 | 37 | Estate Planning Law           |
 | 38 | Advertising                   |
