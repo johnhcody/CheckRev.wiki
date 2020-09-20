@@ -87,6 +87,8 @@
 | 83 | Mediators                     |
 | 84 | Public Relations              |
 | 85 | Trainers                      |
+| 86 | Landscaping                   |
+
 
 ## `restaurant_category`
 
