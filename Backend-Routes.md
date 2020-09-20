@@ -6,6 +6,7 @@
 
 ### `users`
 * `POST /api/users` - Sign Up Page
+* `GET /api/users/:userId` - User Show Page
 
 ### `session`
 * `POST /api/session` - Log in
@@ -18,5 +19,6 @@
 * `PATCH /api/business/:id` - Edits a business page
 
 ### `reviews`
-* `POST /api/business/:review_id/review` - Post a review for a business
-* `DELETE /api/business/:review_id/review` - Delete a review for a business
+* `POST /api/business/:business_id/review` - Post a review for a business
+* `PATCH /api/business/:business_id/update` - Edit a review for a business
+* `DELETE /api/business/:business_id/:review_id` - Delete a review for a business
