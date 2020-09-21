@@ -16,6 +16,7 @@
 * `GET api/businesses` - Returns all businesses
 * `GET /api/businesses/:business_id` - Returns a business page
 * `GET /api/businesses/search?` - Returns businesses that are relevant based on the search (the `?` marks the beginning of the query string)
+* `GET /api/businesses/filters` - Returns filters available for the user to check off to narrow their search of businesses.
 * `POST /api/businesses/` - Creates a business page
 * `PATCH /api/businesses/:business_id` - Edits a business page
 
