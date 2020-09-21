@@ -23,7 +23,35 @@
         highlightsId: [1, 4, 8],
         servicesId: [6, 7, 9],
         ratingAvg: 4.33,
-        hours: ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+        hours: {
+            sun: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            mon: {
+                openTime: null,
+                closeTime: null
+            },
+            tue: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            wed: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            thur: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            fri: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
+            sat: {
+                openTime: "10:00",
+                closeTime: "23:00"
+            },
         webAddress: "https://www.elcantina.com",
         phoneNumber: "809-928-2938" 
       },
@@ -45,7 +73,35 @@
         highlightsId: [4, 6, 11],
         servicesId: [4, 9],
         ratingAvg: 4.25,
-        hours: ["sun", "mon", "tue", "wed", "thu", "fri", "sat"],
+        hours: {
+            sun: {
+                openTime: null,
+                closeTime: null
+            },
+            mon: {
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            tue: {
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            wed: {
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            thur: {
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            fri: {
+                openTime: "09:00",
+                closeTime: "17:00"
+            },
+            sat: {
+                openTime: null,
+                closeTime: null
+            },
         webAddress: "https://www.landscapebyjhc.com",
         phoneNumber: "508-987-6764" 
       }
@@ -99,3 +155,4 @@
   },
   session: { currentUserId: 15 }
 }
+```
