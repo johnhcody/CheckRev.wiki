@@ -111,28 +111,28 @@ note: `highlights` has options for the `amenities_description` field that can be
 
 ## `business_highlights`
 
-|     field    | datatype | details     | other       |
-|:------------:|:--------:|-------------|-------------|
-| business_id  |  integer | null: false | Foreign Key |
-| highlight_id |  integer | null: false | Foreign Key |
+|     field    | datatype | details            | other       |
+|:------------:|:--------:|--------------------|-------------|
+|  business_id |  integer | null: false, index | Foreign Key |
+| highlight_id |  integer | null: false, index | Foreign Key |
 
 note: `business_highlights` is a joins table enabling a many to many relationship between business and highlights.
 
 ## `business_amenities`
 
-|     field    | datatype | details     | other       |
-|:------------:|:--------:|-------------|-------------|
-| business_id  |  integer | null: false | Foreign Key |
-| amenity_id   |  integer | null: false | Foreign Key |
+|    field    | datatype | details            | other       |
+|:-----------:|:--------:|--------------------|-------------|
+| business_id |  integer | null: false, index | Foreign Key |
+| amenity_id  |  integer | null: false, index | Foreign Key |
 
 note: `business_amenities` is a joins table enabling a many to many relationship between business and amenities.
 
 ## `saved_businesses`
 
-|     field    | datatype | details     | other       |
-|:------------:|:--------:|-------------|-------------|
-| business_id  |  integer | null: false | Foreign Key |
-| user_id      |  integer | null: false | Foreign Key |
+|    field    | datatype | details            | other       |
+|:-----------:|:--------:|--------------------|-------------|
+| business_id |  integer | null: false, index | Foreign Key |
+|   user_id   |  integer | null: false, index | Foreign Key |
 
 note: `saved_businesses` is a joins table enabling a many to many relationship between businesses and owners.
 
