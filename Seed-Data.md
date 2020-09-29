@@ -57,7 +57,7 @@
 | 53 | Immigration Law               |
 | 54 | General Litigation            |
 | 55 | Wills, Trusts, & Probates     |
-| 56 | Actives Life                  |
+| 56 | Active  Life                  |
 | 57 | Employment Law                |
 | 58 | Legal Services                |
 | 59 | Tenant & Eviction Law         |
